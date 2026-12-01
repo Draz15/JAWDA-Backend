@@ -1,0 +1,233 @@
+[
+  {
+    "itemId": "v1|110591071424|0",
+    "title": "Canvas Tote Bag Natural",
+    "leafCategoryIds": ["169291"],
+    "categories": [
+      { "categoryId": "169291", "categoryName": "Women's Bags & Handbags" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260010", "categoryName": "Women" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/placeholder/s-l225.jpg"
+    },
+    "price": { "value": "19.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591071424%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/placeholder/s-l225.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Canvas-Tote-Bag-Natural/110591071424?src=urllib&hash=item19bfbdd4c0:g:placeholder",
+    "itemLocation": { "postalCode": "981**", "country": "US" },
+    "adultOnly": false,
+    "legacyItemId": "110591071424",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T21:31:18.000Z",
+    "itemCreationDate": "2026-10-07T21:31:18.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591106885|0",
+    "title": "Statement Italy SH-811",
+    "leafCategoryIds": ["169291"],
+    "categories": [
+      { "categoryId": "169291", "categoryName": "Women's Bags & Handbags" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260010", "categoryName": "Women" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/LYUAAeSwbXlqyq~l/s-l225.jpg"
+    },
+    "price": { "value": "90.00", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591106885%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/LYUAAeSwbXlqyq~l/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Statement-Italy-SH-811/110591106885?src=urllib&hash=item19bfbe5f45:g:LYUAAeSwbXlqyq~l",
+    "itemLocation": { "postalCode": "951**", "country": "US" },
+    "adultOnly": false,
+    "legacyItemId": "110591106885",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-10T21:36:39.000Z",
+    "itemCreationDate": "2026-10-10T21:36:39.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591106532|0",
+    "title": "bag",
+    "leafCategoryIds": ["169291"],
+    "categories": [
+      { "categoryId": "169291", "categoryName": "Women's Bags & Handbags" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260010", "categoryName": "Women" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/LXYAAeSwHrRqyotb/s-l225.jpg"
+    },
+    "price": { "value": "1.00", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591106532%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/LXYAAeSwHrRqyotb/s-l640.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE", "BEST_OFFER"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/bag/110591106532?src=urllib&hash=item19bfbe5de4:g:LXYAAeSwHrRqyotb",
+    "itemLocation": { "postalCode": "961**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/LZkAAeSwpbdqyotf/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591106532",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-10T19:11:01.000Z",
+    "itemCreationDate": "2026-10-10T19:11:01.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591063183|0",
+    "title": "adidas Squad Club Bag MultiColor Womens Bag",
+    "leafCategoryIds": ["169291"],
+    "categories": [
+      { "categoryId": "169291", "categoryName": "Women's Bags & Handbags" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260010", "categoryName": "Women" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VE4AAeSwaGxqxiUl/s-l225.jpg"
+    },
+    "price": { "value": "24.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591063183%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VE4AAeSwaGxqxiUl/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/adidas-Squad-Club-Bag-MultiColor-Womens-Bag/110591063183?src=urllib&hash=item19bfbdb48f:g:VE4AAeSwaGxqxiUl",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VE8AAeSwaGxqxiUm/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/Th4AAeSw0H9qxiUn/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/Th8AAeSw0H9qxiUo/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591063183",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T10:55:37.000Z",
+    "itemCreationDate": "2026-10-07T10:55:37.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110590971666|0",
+    "title": "bag",
+    "leafCategoryIds": ["169291"],
+    "categories": [
+      { "categoryId": "169291", "categoryName": "Women's Bags & Handbags" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260010", "categoryName": "Women" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/KY8AAeSwVYlqw09o/s-l225.jpg"
+    },
+    "price": { "value": "23456.00", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110590971666%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/KY8AAeSwVYlqw09o/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/bag/110590971666?src=urllib&hash=item19bfbc4f12:g:KY8AAeSwVYlqw09o",
+    "itemLocation": { "postalCode": "981**", "country": "US" },
+    "adultOnly": false,
+    "legacyItemId": "110590971666",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-05T07:20:19.000Z",
+    "itemCreationDate": "2026-10-05T07:20:19.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  }
+]

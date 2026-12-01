@@ -1,0 +1,1111 @@
+[
+  {
+    "itemId": "v1|110591065280|0",
+    "title": "Umbro Team Backpack",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TRAAAeSwHdBqxjVF/s-l225.jpg"
+    },
+    "price": { "value": "39.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591065280%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TRAAAeSwHdBqxjVF/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Umbro-Team-Backpack/110591065280?src=urllib&hash=item19bfbdbcc0:g:TRAAAeSwHdBqxjVF",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TREAAeSwHdBqxjVH/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VYwAAeSwaGxqxjVI/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VY0AAeSwaGxqxjVK/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VY4AAeSwaGxqxjVL/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/T20AAeSw0H9qxjVN/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VY8AAeSwaGxqxjVO/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TRIAAeSwHdBqxjVQ/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591065280",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T12:04:33.000Z",
+    "itemCreationDate": "2026-10-07T12:04:33.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110590801393|0",
+    "title": "QA C8 Product Test",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/IFsAAeSwizNqtRkb/s-l225.jpg"
+    },
+    "price": { "value": "25.00", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110590801393%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/IFsAAeSwizNqtRkb/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/QA-C8-Product-Test/110590801393?src=urllib&hash=item19bfb9b5f1:g:IFsAAeSwizNqtRkb",
+    "itemLocation": { "postalCode": "981**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/G8QAAeSwMI1qumng/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110590801393",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-09-28T13:03:36.000Z",
+    "itemCreationDate": "2026-09-28T13:03:36.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591064843|0",
+    "title": "adidas Colombia Stadium Sackpack",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TxAAAeSw0H9qxjB6/s-l225.jpg"
+    },
+    "price": { "value": "24.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591064843%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TxAAAeSw0H9qxjB6/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/adidas-Colombia-Stadium-Sackpack/110591064843?src=urllib&hash=item19bfbdbb0b:g:TxAAAeSw0H9qxjB6",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TLIAAeSwHdBqxjB7/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VQQAAeSwVYlqxjB8/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TxEAAeSw0H9qxjB9/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VQUAAeSwVYlqxjB-/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VS8AAeSwaGxqxjB~/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591064843",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T11:44:00.000Z",
+    "itemCreationDate": "2026-10-07T11:44:00.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591064849|0",
+    "title": "adidas Argentina Stadium Sackpack",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VQYAAeSwVYlqxjCP/s-l225.jpg"
+    },
+    "price": { "value": "24.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591064849%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VQYAAeSwVYlqxjCP/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/adidas-Argentina-Stadium-Sackpack/110591064849?src=urllib&hash=item19bfbdbb11:g:VQYAAeSwVYlqxjCP",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VQcAAeSwVYlqxjCQ/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TLMAAeSwHdBqxjCR/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VTAAAeSwaGxqxjCS/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VTEAAeSwaGxqxjCT/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TLQAAeSwHdBqxjCU/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591064849",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T11:44:22.000Z",
+    "itemCreationDate": "2026-10-07T11:44:22.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591065190|0",
+    "title": "Charly Atlas Backpack Black/Red",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VVIAAeSwVYlqxjSH/s-l225.jpg"
+    },
+    "price": { "value": "39.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591065190%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VVIAAeSwVYlqxjSH/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Charly-Atlas-Backpack-Black-Red/110591065190?src=urllib&hash=item19bfbdbc66:g:VVIAAeSwVYlqxjSH",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TQQAAeSwHdBqxjSI/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TQUAAeSwHdBqxjSJ/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591065190",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T12:01:14.000Z",
+    "itemCreationDate": "2026-10-07T12:01:14.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591064852|0",
+    "title": "adidas Italy Stadium Sackpack",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TxIAAeSw0H9qxjCh/s-l225.jpg"
+    },
+    "price": { "value": "24.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591064852%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TxIAAeSw0H9qxjCh/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/adidas-Italy-Stadium-Sackpack/110591064852?src=urllib&hash=item19bfbdbb14:g:TxIAAeSw0H9qxjCh",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TxMAAeSw0H9qxjCj/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TxQAAeSw0H9qxjCk/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VTIAAeSwaGxqxjCl/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VQgAAeSwVYlqxjCm/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591064852",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T11:44:39.000Z",
+    "itemCreationDate": "2026-10-07T11:44:39.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591069943|0",
+    "title": "Joma Honduras Gym Sack - Navy Blue",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/V4kAAeSwVYlqxlb1/s-l225.jpg"
+    },
+    "price": { "value": "14.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591069943%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/V4kAAeSwVYlqxlb1/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Joma-Honduras-Gym-Sack-Navy-Blue/110591069943?src=urllib&hash=item19bfbdcef7:g:V4kAAeSwVYlqxlb1",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/V4oAAeSwVYlqxlb2/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/V50AAeSwaGxqxlb3/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/V54AAeSwaGxqxlb5/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591069943",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T14:28:10.000Z",
+    "itemCreationDate": "2026-10-07T14:28:10.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110590978537|0",
+    "title": "Heritage Leather Satchel",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/LQwAAeSw0H9qw8IF/s-l225.jpg"
+    },
+    "price": { "value": "159.50", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110590978537%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/LQwAAeSw0H9qw8IF/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Heritage-Leather-Satchel/110590978537?src=urllib&hash=item19bfbc69e9:g:LQwAAeSw0H9qw8IF",
+    "itemLocation": { "postalCode": "951**", "country": "US" },
+    "adultOnly": false,
+    "legacyItemId": "110590978537",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-05T12:34:11.000Z",
+    "itemCreationDate": "2026-10-05T12:34:11.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591007704|0",
+    "title": "Everyday Backpack",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/MhsAAeSwaGxqw721/s-l225.jpg"
+    },
+    "price": { "value": "76.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591007704%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/MhsAAeSwaGxqw721/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Everyday-Backpack/110591007704?src=urllib&hash=item19bfbcdbd8:g:MhsAAeSwaGxqw721",
+    "itemLocation": { "postalCode": "951**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/MhwAAeSwaGxqw722/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/MjAAAeSwVYlqw723/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591007704",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-02T00:35:37.000Z",
+    "itemCreationDate": "2026-10-05T17:17:25.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110590963389|0",
+    "title": "Carry Canvas Tote Bag september Carry Canvas",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/JnwAAeSwizNqt~rX/s-l225.jpg"
+    },
+    "price": { "value": "29.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110590963389%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/JnwAAeSwizNqt~rX/s-l1200.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Carry-Canvas-Tote-Bag-september-Carry-Canvas/110590963389?src=urllib&hash=item19bfbc2ebd:g:JnwAAeSwizNqt~rX",
+    "itemLocation": { "postalCode": "981**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/JqAAAeSwdOdqt~rZ/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/JpsAAeSwTxFqt~rc/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/JqIAAeSwdOdqt~re/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/JqMAAeSwdOdqt~ri/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/H4QAAeSwybJq3vcD/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110590963389",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-05T02:19:52.000Z",
+    "itemCreationDate": "2026-10-05T02:19:52.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591064858|0",
+    "title": "adidas USA Stadium Sackpack",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TLUAAeSwHdBqxjC1/s-l225.jpg"
+    },
+    "price": { "value": "24.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591064858%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TLUAAeSwHdBqxjC1/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/adidas-USA-Stadium-Sackpack/110591064858?src=urllib&hash=item19bfbdbb1a:g:TLUAAeSwHdBqxjC1",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VQkAAeSwVYlqxjC2/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VQoAAeSwVYlqxjC3/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VQsAAeSwVYlqxjC4/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VTMAAeSwaGxqxjC5/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TLYAAeSwHdBqxjC6/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591064858",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T11:45:00.000Z",
+    "itemCreationDate": "2026-10-07T11:45:00.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591065197|0",
+    "title": "Charly Pachuca Backpack Black/Blue",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/T18AAeSw0H9qxjSV/s-l225.jpg"
+    },
+    "price": { "value": "39.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591065197%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/T18AAeSw0H9qxjSV/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Charly-Pachuca-Backpack-Black-Blue/110591065197?src=urllib&hash=item19bfbdbc6d:g:T18AAeSw0H9qxjSV",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VVMAAeSwVYlqxjSW/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VVQAAeSwVYlqxjSX/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591065197",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T12:01:28.000Z",
+    "itemCreationDate": "2026-10-07T12:01:28.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591065243|0",
+    "title": "Charly Leon Backpack Black/Green",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VYUAAeSwaGxqxjT-/s-l225.jpg"
+    },
+    "price": { "value": "39.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591065243%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VYUAAeSwaGxqxjT-/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Charly-Leon-Backpack-Black-Green/110591065243?src=urllib&hash=item19bfbdbc9b:g:VYUAAeSwaGxqxjT-",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VYYAAeSwaGxqxjT~/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TQsAAeSwHdBqxjUA/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591065243",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T12:03:13.000Z",
+    "itemCreationDate": "2026-10-07T12:03:13.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591065246|0",
+    "title": "Charly Santos Backpack Black/Green",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TQwAAeSwHdBqxjUH/s-l225.jpg"
+    },
+    "price": { "value": "39.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591065246%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TQwAAeSwHdBqxjUH/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Charly-Santos-Backpack-Black-Green/110591065246?src=urllib&hash=item19bfbdbc9e:g:TQwAAeSwHdBqxjUH",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VYcAAeSwaGxqxjUI/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/T2kAAeSw0H9qxjUL/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591065246",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T12:03:25.000Z",
+    "itemCreationDate": "2026-10-07T12:03:25.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591064827|0",
+    "title": "adidas Clear Crossbody Bag",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VSkAAeSwaGxqxjA2/s-l225.jpg"
+    },
+    "price": { "value": "34.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591064827%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VSkAAeSwaGxqxjA2/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/adidas-Clear-Crossbody-Bag/110591064827?src=urllib&hash=item19bfbdbafb:g:VSkAAeSwaGxqxjA2",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TKsAAeSwHdBqxjA3/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VQAAAeSwVYlqxjA4/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VSoAAeSwaGxqxjA6/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TKwAAeSwHdBqxjA7/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591064827",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T11:42:52.000Z",
+    "itemCreationDate": "2026-10-07T11:42:52.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591065141|0",
+    "title": "Nike Ball Carry Backpack Navy-Blue",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/T1sAAeSw0H9qxjRq/s-l225.jpg"
+    },
+    "price": { "value": "49.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591065141%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/T1sAAeSw0H9qxjRq/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Nike-Ball-Carry-Backpack-Navy-Blue/110591065141?src=urllib&hash=item19bfbdbc35:g:T1sAAeSw0H9qxjRq",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VXoAAeSwaGxqxjRr/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VXsAAeSwaGxqxjRs/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591065141",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T12:00:45.000Z",
+    "itemCreationDate": "2026-10-07T12:00:45.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591065310|0",
+    "title": "Adidas Striker II Team Backpack - Black",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VW4AAeSwVYlqxjZM/s-l225.jpg"
+    },
+    "price": { "value": "44.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591065310%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VW4AAeSwVYlqxjZM/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Adidas-Striker-II-Team-Backpack-Black/110591065310?src=urllib&hash=item19bfbdbcde:g:VW4AAeSwVYlqxjZM",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TScAAeSwHdBqxjZN/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VW8AAeSwVYlqxjZO/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VaEAAeSwaGxqxjZP/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591065310",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T12:08:48.000Z",
+    "itemCreationDate": "2026-10-07T12:08:48.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591064899|0",
+    "title": "Nike Duffel Bag - Navy Blue",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TNEAAeSwHdBqxjJ2/s-l225.jpg"
+    },
+    "price": { "value": "39.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591064899%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TNEAAeSwHdBqxjJ2/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Nike-Duffel-Bag-Navy-Blue/110591064899?src=urllib&hash=item19bfbdbb43:g:TNEAAeSwHdBqxjJ2",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VSQAAeSwVYlqxjJ4/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TzEAAeSw0H9qxjJ4/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VSUAAeSwVYlqxjJ5/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591064899",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T11:52:26.000Z",
+    "itemCreationDate": "2026-10-07T11:52:26.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591065656|410111777392",
+    "title": "Charly Pachuca Backpack Black",
+    "itemGroupHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/get_items_by_item_group?item_group_id=110591065656",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TYsAAeSwHdBqxjxk/s-l225.jpg"
+    },
+    "price": { "value": "29.99", "currency": "USD" },
+    "itemGroupType": "SELLER_DEFINED_VARIATIONS",
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591065656%7C410111777392",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TYsAAeSwHdBqxjxk/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Charly-Pachuca-Backpack-Black/110591065656?src=urllib&hash=item19bfbdbe38:g:TYsAAeSwHdBqxjxk",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/Vf0AAeSwaGxqxjxl/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VcgAAeSwVYlqxjxm/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TYwAAeSwHdBqxjxn/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/Vf4AAeSwaGxqxjxo/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591065656",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T12:34:49.000Z",
+    "itemCreationDate": "2026-10-07T12:34:49.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591065363|0",
+    "title": "adidas XS Bag Pink/Black",
+    "leafCategoryIds": ["52357"],
+    "categories": [
+      { "categoryId": "52357", "categoryName": "Bags" },
+      { "categoryId": "4250", "categoryName": "Men's Accessories" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260012", "categoryName": "Men" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/T6UAAeSw0H9qxjh3/s-l225.jpg"
+    },
+    "price": { "value": "24.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591065363%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/T6UAAeSw0H9qxjh3/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/adidas-XS-Bag-Pink-Black/110591065363?src=urllib&hash=item19bfbdbd13:g:T6UAAeSw0H9qxjh3",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/T6YAAeSw0H9qxjh4/s-l225.jpg"
+      },
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/Vb8AAeSwaGxqxjh7/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591065363",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T12:18:04.000Z",
+    "itemCreationDate": "2026-10-07T12:18:04.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  }
+]

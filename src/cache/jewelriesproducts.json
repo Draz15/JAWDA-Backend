@@ -1,0 +1,137 @@
+[
+  {
+    "itemId": "v1|110591068369|0",
+    "title": "Braclet- Peru (Blue)",
+    "leafCategoryIds": ["261987"],
+    "categories": [
+      { "categoryId": "261987", "categoryName": "Bracelets & Charms" },
+      { "categoryId": "281", "categoryName": "Jewelry & Watches" },
+      { "categoryId": "10968", "categoryName": "Fashion Jewelry" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VwAAAeSwVYlqxk9d/s-l225.jpg"
+    },
+    "price": { "value": "3.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591068369%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VwAAAeSwVYlqxk9d/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Braclet-Peru-Blue/110591068369?src=urllib&hash=item19bfbdc8d1:g:VwAAAeSwVYlqxk9d",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/URsAAeSw0H9qxk9d/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591068369",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T13:55:43.000Z",
+    "itemCreationDate": "2026-10-07T13:55:43.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591068399|0",
+    "title": "Bracelet -Panama(Red)",
+    "leafCategoryIds": ["261987"],
+    "categories": [
+      { "categoryId": "261987", "categoryName": "Bracelets & Charms" },
+      { "categoryId": "281", "categoryName": "Jewelry & Watches" },
+      { "categoryId": "10968", "categoryName": "Fashion Jewelry" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TswAAeSwHdBqxk-F/s-l225.jpg"
+    },
+    "price": { "value": "6.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591068399%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/TswAAeSwHdBqxk-F/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Bracelet-Panama-Red/110591068399?src=urllib&hash=item19bfbdc8ef:g:TswAAeSwHdBqxk-F",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VyAAAeSwaGxqxk-G/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591068399",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T13:56:24.000Z",
+    "itemCreationDate": "2026-10-07T13:56:24.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591068395|0",
+    "title": "Bracelet-Panama(Blue)",
+    "leafCategoryIds": ["261987"],
+    "categories": [
+      { "categoryId": "261987", "categoryName": "Bracelets & Charms" },
+      { "categoryId": "281", "categoryName": "Jewelry & Watches" },
+      { "categoryId": "10968", "categoryName": "Fashion Jewelry" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VwEAAeSwVYlqxk9i/s-l225.jpg"
+    },
+    "price": { "value": "6.99", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591068395%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with tags",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/VwEAAeSwVYlqxk9i/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Bracelet-Panama-Blue/110591068395?src=urllib&hash=item19bfbdc8eb:g:VwEAAeSwVYlqxk9i",
+    "itemLocation": { "postalCode": "900**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/URwAAeSw0H9qxk9j/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591068395",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-07T13:55:48.000Z",
+    "itemCreationDate": "2026-10-07T13:55:48.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  }
+]

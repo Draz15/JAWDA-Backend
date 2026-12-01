@@ -1,0 +1,46 @@
+[
+  {
+    "itemId": "v1|110590798464|0",
+    "title": "toms shoes for women size 9 new",
+    "leafCategoryIds": ["45333"],
+    "categories": [
+      { "categoryId": "45333", "categoryName": "Flats" },
+      { "categoryId": "3034", "categoryName": "Women's Shoes" },
+      {
+        "categoryId": "11450",
+        "categoryName": "Clothing, Shoes & Accessories"
+      },
+      { "categoryId": "260010", "categoryName": "Women" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/MeoAAeSwTxFquaL-/s-l225.jpg"
+    },
+    "price": { "value": "80.00", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110590798464%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with box",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/MeoAAeSwTxFquaL-/s-l640.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE", "BEST_OFFER"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/toms-shoes-for-women-size-9-new/110590798464?src=urllib&hash=item19bfb9aa80:g:MeoAAeSwTxFquaL-",
+    "itemLocation": { "postalCode": "981**", "country": "US" },
+    "adultOnly": false,
+    "legacyItemId": "110590798464",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-09-27T23:13:54.000Z",
+    "itemCreationDate": "2026-09-27T23:13:54.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  }
+]

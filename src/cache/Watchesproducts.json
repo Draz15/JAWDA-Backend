@@ -1,0 +1,197 @@
+[
+  {
+    "itemId": "v1|110591006838|410111758422",
+    "title": "Smartwatch",
+    "itemGroupHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/get_items_by_item_group?item_group_id=110591006838",
+    "leafCategoryIds": ["31387"],
+    "categories": [
+      { "categoryId": "31387", "categoryName": "Wristwatches" },
+      { "categoryId": "281", "categoryName": "Jewelry & Watches" },
+      {
+        "categoryId": "260324",
+        "categoryName": "Watches, Parts & Accessories"
+      },
+      { "categoryId": "260325", "categoryName": "Watches" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/KaQAAeSwHdBqw72Q/s-l225.jpg"
+    },
+    "price": { "value": "218.90", "currency": "USD" },
+    "itemGroupType": "SELLER_DEFINED_VARIATIONS",
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591006838%7C410111758422",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with box and papers",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/KaQAAeSwHdBqw72Q/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Smartwatch/110591006838?src=urllib&hash=item19bfbcd876:g:KaQAAeSwHdBqw72Q",
+    "itemLocation": { "postalCode": "951**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/Mi4AAeSwVYlqw72R/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591006838",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-05T15:09:16.000Z",
+    "itemCreationDate": "2026-10-05T15:09:16.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591006787|410111757932",
+    "title": "Classic Chronograph Watch",
+    "itemGroupHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/get_items_by_item_group?item_group_id=110591006787",
+    "leafCategoryIds": ["31387"],
+    "categories": [
+      { "categoryId": "31387", "categoryName": "Wristwatches" },
+      { "categoryId": "281", "categoryName": "Jewelry & Watches" },
+      {
+        "categoryId": "260324",
+        "categoryName": "Watches, Parts & Accessories"
+      },
+      { "categoryId": "260325", "categoryName": "Watches" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/KaEAAeSwHdBqw70I/s-l225.jpg"
+    },
+    "price": { "value": "141.90", "currency": "USD" },
+    "itemGroupType": "SELLER_DEFINED_VARIATIONS",
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591006787%7C410111757932",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with box and papers",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/KaEAAeSwHdBqw70I/s-l1200.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Classic-Chronograph-Watch/110591006787?src=urllib&hash=item19bfbcd843:g:KaEAAeSwHdBqw70I",
+    "itemLocation": { "postalCode": "951**", "country": "US" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/MisAAeSwVYlqw70J/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591006787",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-05T15:07:03.000Z",
+    "itemCreationDate": "2026-10-05T15:07:03.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110591117395|0",
+    "title": "Apple Watch Series 6",
+    "leafCategoryIds": ["31387"],
+    "categories": [
+      { "categoryId": "31387", "categoryName": "Wristwatches" },
+      { "categoryId": "281", "categoryName": "Jewelry & Watches" },
+      {
+        "categoryId": "260324",
+        "categoryName": "Watches, Parts & Accessories"
+      },
+      { "categoryId": "260325", "categoryName": "Watches" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/McgAAeSwbXlqzNlh/s-l225.jpg"
+    },
+    "price": { "value": "200.00", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110591117395%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with box and papers",
+    "conditionId": "1000",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/McgAAeSwbXlqzNlh/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE", "BEST_OFFER"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Apple-Watch-Series-6/110591117395?src=urllib&hash=item19bfbe8853:g:McgAAeSwbXlqzNlh",
+    "itemLocation": { "country": "ET" },
+    "additionalImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/MiMAAeSw9nlqzPsJ/s-l225.jpg"
+      }
+    ],
+    "adultOnly": false,
+    "legacyItemId": "110591117395",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-10-12T13:03:09.000Z",
+    "itemCreationDate": "2026-10-12T13:03:09.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  },
+  {
+    "itemId": "v1|110590816679|0",
+    "title": "Casio Watches",
+    "leafCategoryIds": ["31387"],
+    "categories": [
+      { "categoryId": "31387", "categoryName": "Wristwatches" },
+      { "categoryId": "281", "categoryName": "Jewelry & Watches" },
+      {
+        "categoryId": "260324",
+        "categoryName": "Watches, Parts & Accessories"
+      },
+      { "categoryId": "260325", "categoryName": "Watches" }
+    ],
+    "image": {
+      "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/IVwAAeSwMI1qvK8F/s-l225.jpg"
+    },
+    "price": { "value": "25.00", "currency": "USD" },
+    "itemHref": "https://api.sandbox.ebay.com/buy/browse/v1/item/v1%7C110590816679%7C0",
+    "seller": { "feedbackScore": 500 },
+    "condition": "New with imperfections",
+    "conditionId": "1750",
+    "thumbnailImages": [
+      {
+        "imageUrl": "http://i.ebayimg.sandbox.ebay.com/images/g/IVwAAeSwMI1qvK8F/s-l1600.jpg"
+      }
+    ],
+    "shippingOptions": [
+      {
+        "shippingCostType": "FIXED",
+        "shippingCost": { "value": "0.00", "currency": "USD" }
+      }
+    ],
+    "buyingOptions": ["FIXED_PRICE", "BEST_OFFER"],
+    "itemWebUrl": "https://sandbox.ebay.com/itm/Casio-Watches/110590816679?src=urllib&hash=item19bfb9f1a7:g:IVwAAeSwMI1qvK8F",
+    "itemLocation": { "postalCode": "850**", "country": "US" },
+    "adultOnly": false,
+    "legacyItemId": "110590816679",
+    "availableCoupons": false,
+    "itemOriginDate": "2026-09-30T06:33:52.000Z",
+    "itemCreationDate": "2026-09-30T06:33:52.000Z",
+    "topRatedBuyingExperience": false,
+    "priorityListing": false,
+    "listingMarketplaceId": "EBAY_US"
+  }
+]
